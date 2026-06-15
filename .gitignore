@@ -1,0 +1,14 @@
+# Binários compitados da CLI
+snippet
+snippet.exe
+*.exe
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Pastas de IDE e logs
+.idea/
+.vscode/
+.history/
+*.log
